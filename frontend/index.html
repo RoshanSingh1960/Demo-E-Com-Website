@@ -1,0 +1,87 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Astrape.AI</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-left">
+      <img src="/assets/logo.png" class="logo" id="logo">
+      <h1 class="brand">Astrape</h1>
+    </div>
+    <nav class="nav-right">
+      <button id="btn-home" class="btn-link">Home</button>
+      <button id="btn-list" class="btn-link">Shop</button>
+      <button id="btn-cart" class="btn-link">Cart (<span id="cart-count">0</span>)</button>
+      <div id="auth-area">
+        <button id="btn-login" class="btn-primary">Login</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="app">
+    <!-- Views will be injected here -->
+  </main>
+
+  <footer class="footer">
+    <div>© <span id="year"></span> Astrape.AI • Built by Roshan</div>
+    <div>Made for Astrape.AI</div>
+  </footer>
+
+  <!-- Templates -->
+  <template id="home-tpl">
+    <section class="hero">
+      <h2>Welcome to Astrape E-Com</h2>
+      <p>Beautiful products, simple shopping experience.</p>
+      <div class="hero-action">
+        <button id="shop-now" class="btn-primary">Start Shopping</button>
+      </div>
+    </section>
+  </template>
+
+  <template id="list-tpl">
+    <section class="filters">
+      <input id="search" placeholder="Search products..." />
+      <select id="category">
+        <option value="">All categories</option>
+      </select>
+      <input id="minPrice" placeholder="Min price" type="number" />
+      <input id="maxPrice" placeholder="Max price" type="number" />
+      <button id="applyFilters" class="btn">Apply</button>
+    </section>
+    <section id="items" class="items-grid"></section>
+  </template>
+
+  <template id="cart-tpl">
+    <section class="cart-page">
+      <h2>Your Cart</h2>
+      <div id="cart-items"></div>
+      <div class="cart-actions">
+        <div>Total: <span id="cart-total">0</span></div>
+        <button id="checkout" class="btn-primary">Checkout</button>
+      </div>
+    </section>
+  </template>
+
+  <template id="auth-tpl">
+    <section class="auth">
+      <h2 id="auth-title">Login</h2>
+      <form id="auth-form">
+        <input id="name" placeholder="Name (signup only)" />
+        <input id="email" placeholder="Email" required />
+        <input id="password" placeholder="Password" type="password" required />
+        <div class="auth-actions">
+          <button id="submit-auth" class="btn-primary">Submit</button>
+          <button id="toggle-auth" type="button" class="btn-link">Switch to Signup</button>
+        </div>
+      </form>
+    </section>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>

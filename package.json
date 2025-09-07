@@ -1,0 +1,17 @@
+{
+  "name": "ecommerce-spa",
+  "version": "1.0.0",
+  "description": "Simple full-stack e-commerce SPA (Node/Express backend + vanilla JS frontend)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.0",
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "jsonwebtoken": "^9.0.0",
+    "nanoid": "^3.3.11"
+  }
+}
